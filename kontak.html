@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hubungi Kami - MokletTech</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* CSS Tambahan Khusus untuk Form Kontak agar Rapi */
+    .form-group {
+      margin-bottom: 20px;
+      text-align: left;
+    }
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #460808;
+      margin-bottom: 6px;
+    }
+    .form-control {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #d79b9b;
+      border-radius: 6px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.9rem;
+    }
+    .form-control:focus {
+      outline: none;
+      border-color: #aa2626;
+    }
+    .btn-submit {
+      width: 100%;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo">MokletTech</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="layanan.html">Layanan</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Hubungi <span>Kami</span></h1>
+      <p>Punya pertanyaan atau ingin mulai membangun proyek impian Anda? Tim kami siap membantu.</p>
+    </section>
+
+    <section class="layanan" style="border-bottom: none;">
+      <div class="grid">
+        
+        <div class="kartu">
+          <span class="icon">📍</span>
+          <h3>Info Kontak</h3>
+          <p style="margin-bottom: 15px; color: #111;"><strong>Alamat:</strong> Jl. Danau Ranau, Sawojajar, Kota Malang, Jawa Timur</p>
+          <p style="margin-bottom: 15px; color: #111;"><strong>Email:</strong> info@moklettech.com</p>
+          <p style="color: #111;"><strong>Telepon:</strong> +62 812-3456-7890</p>
+        </div>
+
+        <div class="kartu" style="grid-column: span 2;">
+          <span class="icon">✉️</span>
+          <h3>Kirim Pesan</h3>
+          <form action="#" method="POST">
+            <div class="form-group">
+              <label for="nama">Nama Lengkap</label>
+              <input type="text" id="nama" class="form-control" placeholder="Masukkan nama Anda" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Alamat Email</label>
+              <input type="email" id="email" class="form-control" placeholder="nama@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="pesan">Pesan Anda</label>
+              <textarea id="pesan" rows="5" class="form-control" placeholder="Tuliskan pesan atau kebutuhan proyek Anda..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-submit">Kirim Pesan Sekarang</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="nama">MokletTech</p>
+        <p class="tagline">Solusi Digital Untuk Indonesia</p>
+        <p class="copy">©2026 MokletTech. All rights reserved.</p>
+      </div>
+      <div class="footer-nav">
+        <p class="judul">Menu</p>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="layanan.html">Layanan</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
